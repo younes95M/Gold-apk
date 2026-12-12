@@ -1,5 +1,18 @@
 # Gold-apk
 
+## Android app
+
+The native Android app is in `app/` and is written in Kotlin with Jetpack Compose. It works offline and stores products, customers, suppliers, purchases, and invoices on-device. It includes point-of-sale checkout, stock tracking, credit status, WhatsApp reminders, sales reports, store settings, and JSON backup/restore.
+
+Open the project in Android Studio, or build a debug APK with:
+
+```sh
+./gradlew assembleDebug
+```
+
+The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The original browser prototype is retained below.
+The `Android APK` GitHub Actions workflow also builds this APK and publishes it as a downloadable workflow artifact.
+
 ```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
